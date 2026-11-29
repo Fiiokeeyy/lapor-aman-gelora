@@ -106,8 +106,8 @@ export default function TeamShowcase() {
           </p>
         </div>
 
-        {/* Clean Pure Telur Asin Spotlight Card (Zero Background Pattern, Responsive 60/40 Split) */}
-        <div className="rounded-3xl sm:rounded-[2.5rem] bg-[#CCEAFC] border border-[#9DD2F2] shadow-md overflow-hidden">
+        {/* Clean Pure Telur Asin Spotlight Card (Neumorphic Depth, Responsive 60/40 Split) */}
+        <div className="rounded-3xl sm:rounded-[2.5rem] bg-[#CCEAFC] border border-[#9DD2F2] shadow-[6px_6px_16px_rgba(145,192,224,0.32),-4px_-4px_12px_rgba(255,255,255,0.92)] overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-5 items-stretch">
             {/* LEFT 60%: Clean Content Stack */}
             <div className="lg:col-span-3 p-5 sm:p-10 lg:p-12 flex flex-col justify-between gap-6">
@@ -116,7 +116,7 @@ export default function TeamShowcase() {
                 <div
                   role="tablist"
                   aria-label="Pilih Peran Tim Pengembang"
-                  className="grid grid-cols-3 sm:inline-flex items-center gap-1 p-1 rounded-full bg-white/65 border border-[#9DD2F2] w-full sm:w-auto"
+                  className="grid grid-cols-3 sm:inline-flex items-center gap-1 p-1 rounded-full neu-inset w-full sm:w-auto"
                 >
                   {TEAM_ORDER.map((key) => {
                     const item = TEAM_PROFILES[key];
@@ -130,7 +130,7 @@ export default function TeamShowcase() {
                         onClick={() => setActiveKey(key)}
                         className={`min-h-[38px] px-2 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-bold whitespace-nowrap text-center transition-colors ${
                           isActive
-                            ? 'bg-white text-sky-900 shadow-xs'
+                            ? 'bg-white text-sky-900 neu-btn-white'
                             : 'text-slate-700 hover:bg-white/50 hover:text-slate-900'
                         }`}
                       >

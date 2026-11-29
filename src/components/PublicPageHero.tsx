@@ -38,11 +38,11 @@ export default function PublicPageHero({
   return (
     <section className="relative bg-[#f0f7fb] border-b border-[#BFE3F7]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-8 sm:pt-8 sm:pb-12">
-        {/* Sibling Static Pages Single-Row Rounded-XL Switcher (Konsisten dengan Navbar) */}
+        {/* Sibling Static Pages Single-Row Rounded-XL Switcher (Konsisten dengan Navbar + Neumorphism) */}
         <div className="flex justify-center sm:justify-start pb-5 sm:pb-6 border-b border-[#CBE7F7]">
           <nav
             aria-label="Halaman Informasi Publik"
-            className="grid grid-cols-3 sm:inline-flex items-center gap-1 sm:gap-1.5 w-full sm:w-auto bg-white border border-[#9DD2F2] rounded-2xl p-1.5 shadow-[0_8px_20px_-14px_rgba(2,132,199,0.22)]"
+            className="grid grid-cols-3 sm:inline-flex items-center gap-1 sm:gap-1.5 w-full sm:w-auto neu-inset rounded-2xl p-1.5"
           >
             {PUBLIC_DOC_TABS.map((tab) => {
               const isActive = tab.href === currentPath;
@@ -53,8 +53,8 @@ export default function PublicPageHero({
                   aria-current={isActive ? 'page' : undefined}
                   className={`inline-flex items-center justify-center min-w-0 min-h-[42px] px-1.5 sm:px-5 py-2 rounded-xl text-[11px] sm:text-sm font-bold whitespace-nowrap transition-colors ${
                     isActive
-                      ? 'bg-[#0B132B] text-white shadow-[0_8px_18px_-4px_rgba(11,19,43,0.48),inset_0_1px_1px_rgba(255,255,255,0.24)]'
-                      : 'text-slate-700 hover:text-slate-950 hover:bg-[#E5F4FC]'
+                      ? 'bg-[#0B132B] text-white neu-btn-navy'
+                      : 'text-slate-700 hover:text-slate-950 hover:bg-white/80'
                   }`}
                 >
                   <span className="sm:hidden">{tab.mobileLabel}</span>
@@ -95,8 +95,8 @@ export default function PublicPageHero({
           </div>
 
           <div className="lg:col-span-4">
-            <div className="bg-white border border-[#9DD2F2] rounded-2xl p-5 sm:p-6 shadow-[0_14px_34px_-22px_rgba(2,132,199,0.22)] flex items-center gap-4 lg:flex-col lg:items-start">
-              <div className="shrink-0 w-16 h-16 rounded-2xl bg-[#E5F4FC] border border-[#BFE3F7] flex items-center justify-center">
+            <div className="neu-card rounded-2xl p-5 sm:p-6 flex items-center gap-4 lg:flex-col lg:items-start">
+              <div className="shrink-0 w-16 h-16 rounded-2xl neu-inset flex items-center justify-center">
                 {rightVisual}
               </div>
               <div className="min-w-0">

@@ -50,6 +50,51 @@ html.lenis, html.lenis body {
   background-size: 30px 30px;
 }
 
+/* Lightweight Telur-Asin Neumorphism System (Zero blur, static dual-shadows for 60fps on low-end devices) */
+.neu-card {
+  background-color: #ffffff;
+  border: 1px solid #cde8f8;
+  box-shadow:
+    6px 6px 14px rgba(145, 192, 224, 0.28),
+    -4px -4px 12px rgba(255, 255, 255, 0.96);
+}
+
+.neu-surface {
+  background-color: #f3fafe;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  box-shadow:
+    5px 5px 12px rgba(145, 192, 224, 0.32),
+    -5px -5px 12px rgba(255, 255, 255, 0.96);
+}
+
+.neu-inset {
+  background-color: #eaf5fc;
+  border: 1px solid rgba(157, 210, 242, 0.55);
+  box-shadow:
+    inset 3px 3px 7px rgba(145, 192, 224, 0.32),
+    inset -3px -3px 7px rgba(255, 255, 255, 0.92);
+}
+
+.neu-btn-white {
+  box-shadow:
+    4px 4px 10px rgba(145, 192, 224, 0.32),
+    -3px -3px 8px rgba(255, 255, 255, 0.96);
+}
+
+.neu-btn-navy {
+  box-shadow:
+    4px 6px 14px rgba(11, 19, 43, 0.36),
+    -2px -2px 6px rgba(255, 255, 255, 0.5),
+    inset 0 1px 1px rgba(255, 255, 255, 0.24);
+}
+
+.neu-btn-orange {
+  box-shadow:
+    4px 6px 14px rgba(249, 115, 22, 0.32),
+    -2px -2px 6px rgba(255, 255, 255, 0.65),
+    inset 0 1px 1px rgba(255, 255, 255, 0.38);
+}
+
 /* Accessibility Base Layer: Consistent Pointer & Visible Focus Ring (WCAG 2.1 AA) */
 @layer base {
   a[href],

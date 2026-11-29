@@ -37,7 +37,7 @@ export default function PrivacyAccessExplorer() {
     <section
       id="simulasi-akses"
       aria-labelledby="simulasi-akses-heading"
-      className="bg-[#CCEAFC] border border-[#9DD2F2] rounded-2xl p-5 sm:p-7 shadow-sm scroll-mt-24"
+      className="bg-[#CCEAFC] border border-[#9DD2F2] rounded-2xl p-5 sm:p-7 shadow-[6px_6px_14px_rgba(145,192,224,0.3),-4px_-4px_12px_rgba(255,255,255,0.92)] scroll-mt-24"
     >
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
@@ -52,17 +52,17 @@ export default function PrivacyAccessExplorer() {
             Siswa dan Console Admin Guru BK.
           </p>
         </div>
-        <div className="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-white border border-[#9DD2F2] text-xs font-bold text-sky-900 shrink-0">
+        <div className="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-white border border-[#9DD2F2] text-xs font-bold text-sky-900 neu-btn-white shrink-0">
           <Lock className="w-3.5 h-3.5 text-sky-600" aria-hidden="true" />
           <span>Isolasi Firestore RBAC</span>
         </div>
       </div>
 
-      {/* Role Switcher Tabs (Single-Row Mobile & Desktop, 3D Active Navy matching Navbar) */}
+      {/* Role Switcher Tabs (Single-Row Mobile & Desktop, Neumorphic Inset + Navy 3D) */}
       <div
         role="tablist"
         aria-label="Pilih peran akun untuk melihat izin data"
-        className="mt-5 grid grid-cols-3 gap-1 sm:gap-2 bg-white border border-[#9DD2F2] rounded-2xl p-1.5"
+        className="mt-5 grid grid-cols-3 gap-1 sm:gap-2 neu-inset rounded-2xl p-1.5"
       >
         {ROLE_VISIBILITY_RULES.map((role) => {
           const isSelected = role.id === selectedRole;
@@ -77,8 +77,8 @@ export default function PrivacyAccessExplorer() {
               onClick={() => setSelectedRole(role.id)}
               className={`min-w-0 min-h-[44px] px-1.5 sm:px-3.5 py-2 rounded-xl text-[11px] sm:text-sm font-bold text-center whitespace-nowrap transition-colors cursor-pointer ${
                 isSelected
-                  ? 'bg-[#0B132B] text-white shadow-[0_8px_18px_-4px_rgba(11,19,43,0.48),inset_0_1px_1px_rgba(255,255,255,0.24)]'
-                  : 'text-slate-700 hover:text-slate-950 hover:bg-[#E5F4FC]'
+                  ? 'bg-[#0B132B] text-white neu-btn-navy'
+                  : 'text-slate-700 hover:text-slate-950 hover:bg-white/80'
               }`}
             >
               <span className="sm:hidden">{role.mobileLabel}</span>
@@ -93,7 +93,7 @@ export default function PrivacyAccessExplorer() {
         role="tabpanel"
         id={`panel-${activeRule.id}`}
         aria-labelledby={`tab-${activeRule.id}`}
-        className="mt-4 bg-white border border-[#9DD2F2] rounded-xl p-4 sm:p-5 shadow-2xs"
+        className="mt-4 neu-card rounded-xl p-4 sm:p-5"
       >
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 pb-4 border-b border-[#E5F4FC]">
           <span className="text-sm font-bold text-slate-900">

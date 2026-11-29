@@ -50,7 +50,7 @@ export default function KebijakanPrivasiPage() {
         {/* Compact Mobile Section Jump Grid */}
         <nav
           aria-label="Navigasi cepat pasal kebijakan privasi"
-          className="lg:hidden mb-6 bg-white border border-[#9DD2F2] rounded-2xl p-3.5"
+          className="lg:hidden mb-6 neu-card rounded-2xl p-3.5"
         >
           <p className="text-xs font-bold uppercase tracking-wide text-slate-600 mb-2.5">
             Loncat ke Bagian
@@ -60,7 +60,7 @@ export default function KebijakanPrivasiPage() {
               <a
                 key={item.id}
                 href={`#${item.id}`}
-                className="inline-flex items-center gap-1.5 min-h-[40px] px-3 py-1.5 rounded-xl bg-[#E5F4FC] border border-[#9DD2F2] text-xs font-bold text-slate-900 hover:bg-[#CCEAFC] transition-colors last:col-span-2 sm:last:col-span-1"
+                className="inline-flex items-center gap-1.5 min-h-[40px] px-3 py-1.5 rounded-xl bg-[#E5F4FC] border border-[#9DD2F2] neu-btn-white text-xs font-bold text-slate-900 hover:bg-[#CCEAFC] transition-colors last:col-span-2 sm:last:col-span-1"
               >
                 <span className="text-sky-700 tabular-nums shrink-0">{item.number}</span>
                 <span className="truncate">{item.shortLabel}</span>
@@ -74,7 +74,7 @@ export default function KebijakanPrivasiPage() {
           <aside className="hidden lg:block lg:col-span-4 lg:sticky lg:top-24 space-y-5">
             <nav
               aria-label="Daftar isi kebijakan privasi"
-              className="bg-white border border-[#9DD2F2] rounded-2xl p-5 shadow-[0_14px_34px_-24px_rgba(2,132,199,0.2)]"
+              className="neu-card rounded-2xl p-5"
             >
               <h2 className="text-sm font-bold uppercase tracking-wide text-slate-900 pb-3 border-b border-[#E5F4FC]">
                 Daftar Isi Dokumen
@@ -86,7 +86,7 @@ export default function KebijakanPrivasiPage() {
                       href={`#${item.id}`}
                       className="flex items-center gap-3 min-h-[44px] px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 hover:bg-[#E5F4FC]/70 hover:text-slate-950 transition-colors"
                     >
-                      <span className="w-6 h-6 rounded-lg bg-[#E5F4FC] border border-[#9DD2F2] text-sky-900 text-xs font-bold flex items-center justify-center shrink-0 tabular-nums">
+                      <span className="w-6 h-6 rounded-lg neu-inset text-sky-900 text-xs font-bold flex items-center justify-center shrink-0 tabular-nums">
                         {item.number}
                       </span>
                       <span className="leading-snug">{item.label}</span>
@@ -96,7 +96,7 @@ export default function KebijakanPrivasiPage() {
               </ol>
             </nav>
 
-            <div className="bg-white border border-[#9DD2F2] rounded-2xl p-5 shadow-[0_14px_34px_-24px_rgba(2,132,199,0.16)]">
+            <div className="neu-card rounded-2xl p-5">
               <div className="flex items-center gap-2 text-slate-900 font-bold text-sm">
                 <ShieldCheck className="w-4 h-4 text-sky-600 shrink-0" aria-hidden="true" />
                 <span>Masih Ragu Soal Kerahasiaan?</span>
@@ -107,7 +107,7 @@ export default function KebijakanPrivasiPage() {
               </p>
               <Link
                 href="/pusat-bantuan"
-                className="mt-4 inline-flex items-center justify-center gap-2 w-full min-h-[44px] px-4 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold shadow-[0_8px_18px_-4px_rgba(249,115,22,0.45),inset_0_1px_1px_rgba(255,255,255,0.35)] transition-all"
+                className="mt-4 inline-flex items-center justify-center gap-2 w-full min-h-[44px] px-4 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold neu-btn-orange transition-colors"
               >
                 <span>Buka Pusat Bantuan</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -117,7 +117,7 @@ export default function KebijakanPrivasiPage() {
 
           {/* Editorial Content & Interactive Privacy Matrix */}
           <div className="lg:col-span-8 space-y-8">
-            <article className="bg-white border border-[#9DD2F2] rounded-2xl shadow-[0_14px_34px_-24px_rgba(2,132,199,0.2)] divide-y divide-[#E5F4FC]">
+            <article className="neu-card rounded-2xl divide-y divide-[#E5F4FC]">
               {PRIVACY_SECTIONS.map((section) => (
                 <section
                   key={section.id}
@@ -126,7 +126,7 @@ export default function KebijakanPrivasiPage() {
                   className="p-6 sm:p-8 scroll-mt-24"
                 >
                   <div className="flex items-start gap-3.5">
-                    <span className="shrink-0 w-9 h-9 rounded-xl bg-[#E5F4FC] border border-[#9DD2F2] text-sky-900 text-sm font-bold flex items-center justify-center tabular-nums mt-0.5">
+                    <span className="shrink-0 w-9 h-9 rounded-xl neu-inset text-sky-900 text-sm font-bold flex items-center justify-center tabular-nums mt-0.5">
                       {section.number}
                     </span>
                     <div>
@@ -153,7 +153,7 @@ export default function KebijakanPrivasiPage() {
                       {section.bullets.map((item) => (
                         <div
                           key={item.label}
-                          className="rounded-xl bg-[#F0F8FD] border border-[#BFE3F7] p-4"
+                          className="rounded-xl neu-surface p-4"
                         >
                           <div className="flex items-center gap-2">
                             <CheckCircle2
@@ -173,7 +173,7 @@ export default function KebijakanPrivasiPage() {
                   )}
 
                   {section.note && (
-                    <div className="mt-5 rounded-xl bg-[#E5F4FC] border border-[#9DD2F2] p-4 flex items-start gap-3 text-sm text-slate-900 font-medium leading-relaxed">
+                    <div className="mt-5 rounded-xl neu-inset p-4 flex items-start gap-3 text-sm text-slate-900 font-medium leading-relaxed">
                       <ShieldCheck
                         className="w-5 h-5 text-orange-500 shrink-0 mt-0.5"
                         aria-hidden="true"
@@ -189,7 +189,7 @@ export default function KebijakanPrivasiPage() {
             <PrivacyAccessExplorer />
 
             {/* High-Contrast Footer Accountability Note */}
-            <div className="bg-white border border-[#9DD2F2] rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div className="neu-card rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <div>
                 <h2 className="text-base font-bold text-slate-900">
                   Kepatuhan Tata Kelola Data Sekolah
@@ -202,7 +202,7 @@ export default function KebijakanPrivasiPage() {
               </div>
               <Link
                 href="/syarat-ketentuan"
-                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-[#E5F4FC] hover:bg-[#CCEAFC] border border-[#9DD2F2] text-slate-900 text-sm font-bold shrink-0 transition-colors"
+                className="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-[#E5F4FC] hover:bg-[#CCEAFC] border border-[#9DD2F2] neu-btn-white text-slate-900 text-sm font-bold shrink-0 transition-colors"
               >
                 <span>Lihat Syarat & Ketentuan</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />

@@ -25,10 +25,6 @@ import {
   HandcraftedPencilIcon,
   PencilSketchUnderline,
   HanddrawnDownArrow,
-  Hero3DShieldLock,
-  Hero3DVerifiedMedal,
-  Hero3DMegaphone,
-  Hero3DSealedEnvelope,
   Icon3DStepLogin,
   Icon3DStepReport,
   Icon3DStepTrack,
@@ -175,56 +171,21 @@ export default function HomePage() {
     <div className="bg-[#f0f7fb] min-h-screen flex flex-col font-sans overflow-x-clip text-slate-900 selection:bg-orange-100 selection:text-orange-900">
       <div className="flex-grow">
         {/* ========================================================================= */}
-        {/* 1. HERO SECTION (Clean Telur Asin Canvas + Minimal Orbital + 4 3D Icons)  */}
+        {/* 1. HERO SECTION (Clean, Airy Telur Asin Canvas + Light Orbital Rings)     */}
         {/* ========================================================================= */}
         <section id="beranda" className="relative pt-6 sm:pt-12 pb-20 sm:pb-28 bg-[#f0f7fb] overflow-hidden">
-          {/* Minimal 2-Ring Orbital Centerpiece Pattern (Clean, No Busy Grid Dots) */}
+          {/* Minimal 2-Ring Orbital Centerpiece Pattern (Zero blur for 60fps on low-end devices) */}
           <div
             aria-hidden="true"
-            className="absolute top-[300px] sm:top-[350px] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[620px] h-[620px] sm:w-[880px] sm:h-[880px] lg:w-[1040px] lg:h-[1040px] pointer-events-none -z-0 select-none [mask-image:radial-gradient(circle_at_50%_45%,#000_45%,transparent_78%)]"
+            className="absolute top-[280px] sm:top-[330px] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[580px] h-[580px] sm:w-[820px] sm:h-[820px] lg:w-[980px] lg:h-[980px] pointer-events-none -z-0 select-none [mask-image:radial-gradient(circle_at_50%_45%,#000_42%,transparent_75%)]"
           >
-            <div className="absolute inset-0 rounded-full bg-radial from-white/75 via-[#E5F4FC]/45 to-transparent blur-2xl"></div>
-            <svg className="w-full h-full text-[#9DD2F2]/60" viewBox="0 0 1000 1000" fill="none">
+            <svg className="w-full h-full text-[#9DD2F2]/55" viewBox="0 0 1000 1000" fill="none">
               <circle cx="500" cy="500" r="260" stroke="currentColor" strokeWidth="1.25" />
               <circle cx="500" cy="500" r="410" stroke="currentColor" strokeWidth="1.25" strokeDasharray="6 10" />
             </svg>
           </div>
 
           <div className="container mx-auto px-4 sm:px-6 max-w-6xl text-center relative z-10">
-            {/* Upper 3D Static Title Decorations Only */}
-            <div
-              aria-hidden="true"
-              className="hidden lg:flex flex-col items-center gap-1.5 absolute -top-1 left-2 xl:left-6 z-20 pointer-events-none select-none"
-            >
-              <Hero3DShieldLock />
-              <span className="px-2.5 py-0.5 rounded-full bg-white border border-[#BFE3F7] text-[10px] font-extrabold text-sky-900 shadow-2xs">
-                Proteksi Enkripsi
-              </span>
-            </div>
-
-            <div
-              aria-hidden="true"
-              className="hidden lg:flex flex-col items-center gap-1.5 absolute -top-1 right-2 xl:right-6 z-20 pointer-events-none select-none"
-            >
-              <Hero3DVerifiedMedal />
-              <span className="px-2.5 py-0.5 rounded-full bg-white border border-[#BFE3F7] text-[10px] font-extrabold text-sky-900 shadow-2xs">
-                100% Rahasia &amp; Aman
-              </span>
-            </div>
-
-            <div
-              aria-hidden="true"
-              className="hidden xl:flex absolute top-40 left-2 2xl:left-8 z-10 pointer-events-none select-none"
-            >
-              <Hero3DMegaphone />
-            </div>
-
-            <div
-              aria-hidden="true"
-              className="hidden xl:flex absolute top-40 right-2 2xl:right-8 z-10 pointer-events-none select-none"
-            >
-              <Hero3DSealedEnvelope />
-            </div>
 
             {/* Top Brand Identity Line: Bespoke Pencil Vector + Downward Curved Arrow */}
             <div className="inline-flex flex-wrap items-center justify-center gap-2 mb-4 select-none">
@@ -253,12 +214,12 @@ export default function HomePage() {
               resmi dalam satu platform aman.
             </p>
 
-            {/* Primary & Secondary Action CTAs (Solid Warm Orange) */}
+            {/* Primary & Secondary Action CTAs (Solid Warm Orange + Neumorphic Depth) */}
             <div className="mt-8 sm:mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4">
               <button
                 type="button"
                 onClick={handleLaporClick}
-                className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-extrabold text-sm sm:text-base shadow-md shadow-orange-500/20 active:scale-95 transition-colors"
+                className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-extrabold text-sm sm:text-base neu-btn-orange active:scale-95 transition-colors"
               >
                 <ShieldAlert size={18} className="stroke-[2.5]" aria-hidden="true" />
                 <span>Laporkan Kasus Sekarang</span>
@@ -266,7 +227,7 @@ export default function HomePage() {
 
               <Link
                 href="/#alur"
-                className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white hover:bg-[#E5F4FC] text-sky-900 font-bold text-sm sm:text-base border border-[#9DD2F2] shadow-xs active:scale-95 transition-colors"
+                className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white hover:bg-[#E5F4FC] text-sky-900 font-bold text-sm sm:text-base border border-[#9DD2F2] neu-btn-white active:scale-95 transition-colors"
               >
                 <HeartHandshake size={18} className="text-sky-600" aria-hidden="true" />
                 <span>Pelajari Alur Laporan</span>
@@ -437,7 +398,7 @@ export default function HomePage() {
                     <div
                       role="tablist"
                       aria-label="Filter Periode Simulasi"
-                      className="inline-flex p-1 rounded-xl bg-[#E5F4FC] text-xs font-bold text-slate-600 border border-[#BFE3F7]"
+                      className="inline-flex p-1 rounded-xl neu-inset text-xs font-bold text-slate-600"
                     >
                       <button
                         type="button"
@@ -468,7 +429,7 @@ export default function HomePage() {
                     {mockupData.rows.map((row) => (
                       <div
                         key={row.id + row.title}
-                        className="flex flex-col sm:flex-row sm:items-center justify-between p-3 rounded-xl bg-[#F0F8FD] border border-[#BFE3F7]/70 gap-2"
+                        className="flex flex-col sm:flex-row sm:items-center justify-between p-3 rounded-xl neu-surface gap-2"
                       >
                         <div className="flex items-center gap-3">
                           <div
@@ -537,7 +498,7 @@ export default function HomePage() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-8 relative z-10">
                 {/* Step 1 */}
                 <div className="text-center flex flex-col items-center">
-                  <div className="w-32 h-32 rounded-3xl bg-[#F0F8FD] border border-[#BFE3F7] flex items-center justify-center shadow-xs mb-6 relative">
+                  <div className="w-32 h-32 rounded-3xl neu-inset flex items-center justify-center mb-6 relative">
                     <Icon3DStepLogin />
                     <span className="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-[#0284C7] text-white text-xs font-black flex items-center justify-center border-2 border-white shadow-xs">
                       1
@@ -551,7 +512,7 @@ export default function HomePage() {
 
                 {/* Step 2 */}
                 <div className="text-center flex flex-col items-center">
-                  <div className="w-32 h-32 rounded-3xl bg-[#F0F8FD] border border-[#BFE3F7] flex items-center justify-center shadow-xs mb-6 relative">
+                  <div className="w-32 h-32 rounded-3xl neu-inset flex items-center justify-center mb-6 relative">
                     <Icon3DStepReport />
                     <span className="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-orange-500 text-white text-xs font-black flex items-center justify-center border-2 border-white shadow-xs">
                       2
@@ -565,7 +526,7 @@ export default function HomePage() {
 
                 {/* Step 3 */}
                 <div className="text-center flex flex-col items-center">
-                  <div className="w-32 h-32 rounded-3xl bg-[#F0F8FD] border border-[#BFE3F7] flex items-center justify-center shadow-xs mb-6 relative">
+                  <div className="w-32 h-32 rounded-3xl neu-inset flex items-center justify-center mb-6 relative">
                     <Icon3DStepTrack />
                     <span className="absolute -top-2.5 -right-2.5 w-7 h-7 rounded-full bg-emerald-600 text-white text-xs font-black flex items-center justify-center border-2 border-white shadow-xs">
                       3
@@ -603,7 +564,7 @@ export default function HomePage() {
             {/* 6 Cards with Upgraded Multi-Plane 3D Pedestal Icons */}
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {/* Card 1 */}
-              <div className="group p-7 rounded-2xl bg-white border border-[#BFE3F7] hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between shadow-[0_8px_24px_-12px_rgba(2,132,199,0.12)]">
+              <div className="group p-7 rounded-2xl neu-card hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <Icon3DSecurity />
@@ -627,7 +588,7 @@ export default function HomePage() {
               </div>
 
               {/* Card 2 */}
-              <div className="group p-7 rounded-2xl bg-white border border-[#BFE3F7] hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between shadow-[0_8px_24px_-12px_rgba(2,132,199,0.12)]">
+              <div className="group p-7 rounded-2xl neu-card hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <Icon3DTimeline />
@@ -651,7 +612,7 @@ export default function HomePage() {
               </div>
 
               {/* Card 3 */}
-              <div className="group p-7 rounded-2xl bg-white border border-[#BFE3F7] hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between shadow-[0_8px_24px_-12px_rgba(2,132,199,0.12)]">
+              <div className="group p-7 rounded-2xl neu-card hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <Icon3DCounseling />
@@ -675,7 +636,7 @@ export default function HomePage() {
               </div>
 
               {/* Card 4 */}
-              <div className="group p-7 rounded-2xl bg-white border border-[#BFE3F7] hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between shadow-[0_8px_24px_-12px_rgba(2,132,199,0.12)]">
+              <div className="group p-7 rounded-2xl neu-card hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <Icon3DEvidence />
@@ -699,7 +660,7 @@ export default function HomePage() {
               </div>
 
               {/* Card 5 */}
-              <div className="group p-7 rounded-2xl bg-white border border-[#BFE3F7] hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between shadow-[0_8px_24px_-12px_rgba(2,132,199,0.12)]">
+              <div className="group p-7 rounded-2xl neu-card hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <Icon3DAlert />
@@ -723,7 +684,7 @@ export default function HomePage() {
               </div>
 
               {/* Card 6 */}
-              <div className="group p-7 rounded-2xl bg-white border border-[#BFE3F7] hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between shadow-[0_8px_24px_-12px_rgba(2,132,199,0.12)]">
+              <div className="group p-7 rounded-2xl neu-card hover:border-sky-400 transition-colors duration-200 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-5">
                     <Icon3DAnalytics />
@@ -773,7 +734,7 @@ export default function HomePage() {
             {/* Clean Architectural Branching Root System (Zero Stray Dots or Dashed Clutter) */}
             <div className="relative">
               {/* Central Root Hub Card */}
-              <div className="max-w-md mx-auto p-6 sm:p-7 rounded-2xl bg-white border-2 border-orange-300 shadow-[0_14px_34px_-14px_rgba(249,115,22,0.22)] text-center relative z-10">
+              <div className="max-w-md mx-auto p-6 sm:p-7 rounded-2xl neu-card border-2 border-orange-300 text-center relative z-10">
                 <div className="mb-3">
                   <Icon3DRegulationHub />
                 </div>
@@ -815,7 +776,7 @@ export default function HomePage() {
               {/* 4 Branching Compliance Pillar Cards */}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10 pl-5 lg:pl-0 border-l-2 border-[#7DD3FC]/80 lg:border-l-0">
                 {/* Pillar 1 */}
-                <div className="p-6 rounded-2xl bg-white border border-[#BFE3F7] border-t-[3px] lg:border-t-[#0284C7] hover:border-sky-400 transition-colors relative shadow-[0_8px_24px_-14px_rgba(2,132,199,0.16)]">
+                <div className="p-6 rounded-2xl neu-card border-t-[3px] lg:border-t-[#0284C7] hover:border-sky-400 transition-colors relative">
                   <div
                     aria-hidden="true"
                     className="lg:hidden absolute top-10 -left-[27px] w-5 h-0.5 bg-[#0284C7]"
@@ -833,7 +794,7 @@ export default function HomePage() {
                 </div>
 
                 {/* Pillar 2 */}
-                <div className="p-6 rounded-2xl bg-white border border-[#BFE3F7] border-t-[3px] lg:border-t-orange-500 hover:border-orange-400 transition-colors relative shadow-[0_8px_24px_-14px_rgba(249,115,22,0.16)]">
+                <div className="p-6 rounded-2xl neu-card border-t-[3px] lg:border-t-orange-500 hover:border-orange-400 transition-colors relative">
                   <div
                     aria-hidden="true"
                     className="lg:hidden absolute top-10 -left-[27px] w-5 h-0.5 bg-orange-500"
@@ -851,7 +812,7 @@ export default function HomePage() {
                 </div>
 
                 {/* Pillar 3 */}
-                <div className="p-6 rounded-2xl bg-white border border-[#BFE3F7] border-t-[3px] lg:border-t-emerald-600 hover:border-emerald-400 transition-colors relative shadow-[0_8px_24px_-14px_rgba(16,185,129,0.16)]">
+                <div className="p-6 rounded-2xl neu-card border-t-[3px] lg:border-t-emerald-600 hover:border-emerald-400 transition-colors relative">
                   <div
                     aria-hidden="true"
                     className="lg:hidden absolute top-10 -left-[27px] w-5 h-0.5 bg-emerald-600"
@@ -869,7 +830,7 @@ export default function HomePage() {
                 </div>
 
                 {/* Pillar 4 */}
-                <div className="p-6 rounded-2xl bg-white border border-[#BFE3F7] border-t-[3px] lg:border-t-[#0284C7] hover:border-sky-400 transition-colors relative shadow-[0_8px_24px_-14px_rgba(2,132,199,0.16)]">
+                <div className="p-6 rounded-2xl neu-card border-t-[3px] lg:border-t-[#0284C7] hover:border-sky-400 transition-colors relative">
                   <div
                     aria-hidden="true"
                     className="lg:hidden absolute top-10 -left-[27px] w-5 h-0.5 bg-[#0284C7]"
@@ -918,7 +879,7 @@ export default function HomePage() {
                 </div>
 
                 {/* BK Counseling Helpdesk Card */}
-                <div className="p-6 rounded-2xl bg-white border border-[#BFE3F7] shadow-xs space-y-4">
+                <div className="p-6 rounded-2xl neu-card space-y-4">
                   <div className="flex items-center gap-3">
                     <div className="w-11 h-11 rounded-xl bg-orange-500 text-white flex items-center justify-center">
                       <PhoneCall size={20} aria-hidden="true" />
@@ -951,7 +912,7 @@ export default function HomePage() {
                   return (
                     <div
                       key={faq.q}
-                      className="rounded-2xl bg-white border border-[#BFE3F7]/90 overflow-hidden transition-colors"
+                      className="rounded-2xl neu-card overflow-hidden transition-colors"
                     >
                       <button
                         type="button"
@@ -996,7 +957,7 @@ export default function HomePage() {
         {/* ========================================================================= */}
         <section className="py-16 sm:py-24 bg-white">
           <div className="container mx-auto px-6 max-w-5xl">
-            <div className="p-10 sm:p-16 rounded-[2.5rem] bg-[#CCEAFC] border border-[#9DD2F2] text-center relative overflow-hidden shadow-md">
+            <div className="p-10 sm:p-16 rounded-[2.5rem] bg-[#CCEAFC] border border-[#9DD2F2] text-center relative overflow-hidden shadow-[6px_6px_16px_rgba(145,192,224,0.32),-4px_-4px_12px_rgba(255,255,255,0.94)]">
               <div className="relative z-10 max-w-2xl mx-auto">
                 <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
                   Mari Ciptakan Lingkungan <br className="hidden sm:inline" />
@@ -1010,7 +971,7 @@ export default function HomePage() {
                 <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
                   <Link
                     href="/siswa/daftar"
-                    className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-8 py-3.5 rounded-xl bg-white text-sky-700 font-extrabold text-sm sm:text-base shadow-sm hover:bg-sky-50 transition-colors active:scale-95"
+                    className="w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center px-8 py-3.5 rounded-xl bg-white text-sky-700 font-extrabold text-sm sm:text-base neu-btn-white hover:bg-sky-50 transition-colors active:scale-95"
                   >
                     Daftar Sekarang
                   </Link>

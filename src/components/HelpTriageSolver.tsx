@@ -19,7 +19,7 @@ export default function HelpTriageSolver() {
     <section
       id="panduan-cepat"
       aria-labelledby="panduan-cepat-heading"
-      className="bg-white border border-[#9DD2F2] rounded-2xl p-5 sm:p-8 shadow-[0_14px_34px_-24px_rgba(2,132,199,0.2)]"
+      className="neu-card rounded-2xl p-5 sm:p-8"
     >
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
         <div>
@@ -34,17 +34,17 @@ export default function HelpTriageSolver() {
             menghubungi Guru BK.
           </p>
         </div>
-        <div className="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-[#E5F4FC] border border-[#9DD2F2] text-xs font-bold text-sky-900 shrink-0">
+        <div className="inline-flex items-center gap-1.5 self-start sm:self-center px-3.5 py-1.5 rounded-xl neu-inset text-xs font-bold text-sky-900 shrink-0">
           <HelpCircle className="w-3.5 h-3.5 text-sky-600" aria-hidden="true" />
           <span>Solusi Cepat 3 Langkah</span>
         </div>
       </div>
 
-      {/* Topic Selector (Single-Row Mobile & Desktop, 3D Active Navy matching Navbar) */}
+      {/* Topic Selector (Single-Row Mobile & Desktop, Neumorphic Inset + Navy 3D) */}
       <div
         role="tablist"
         aria-label="Pilih topik kendala pengguna"
-        className="mt-6 grid grid-cols-3 gap-1 sm:gap-2 bg-[#E5F4FC] border border-[#9DD2F2] rounded-2xl p-1.5"
+        className="mt-6 grid grid-cols-3 gap-1 sm:gap-2 neu-inset rounded-2xl p-1.5"
       >
         {HELP_TRIAGE_SOLUTIONS.map((item) => {
           const isSelected = item.id === activeIssue;
@@ -59,8 +59,8 @@ export default function HelpTriageSolver() {
               onClick={() => setActiveIssue(item.id)}
               className={`min-w-0 min-h-[44px] px-1.5 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-bold text-center whitespace-nowrap transition-colors cursor-pointer ${
                 isSelected
-                  ? 'bg-[#0B132B] text-white shadow-[0_8px_18px_-4px_rgba(11,19,43,0.48),inset_0_1px_1px_rgba(255,255,255,0.24)]'
-                  : 'text-slate-700 hover:bg-white hover:text-slate-950'
+                  ? 'bg-[#0B132B] text-white neu-btn-navy'
+                  : 'text-slate-700 hover:bg-white/80 hover:text-slate-950'
               }`}
             >
               <span className="sm:hidden">{item.mobileLabel}</span>
@@ -75,7 +75,7 @@ export default function HelpTriageSolver() {
         role="tabpanel"
         id={`triage-panel-${solution.id}`}
         aria-labelledby={`triage-tab-${solution.id}`}
-        className="mt-5 rounded-2xl bg-[#F0F8FD] border border-[#BFE3F7] p-5 sm:p-6"
+        className="mt-5 rounded-2xl neu-surface p-5 sm:p-6"
       >
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <div className="lg:col-span-8">
@@ -89,7 +89,7 @@ export default function HelpTriageSolver() {
             <ol className="mt-4 space-y-3">
               {solution.steps.map((step, index) => (
                 <li key={step} className="flex items-start gap-3">
-                  <span className="shrink-0 w-6 h-6 rounded-lg bg-white border border-[#9DD2F2] text-sky-900 text-xs font-bold flex items-center justify-center mt-0.5 tabular-nums">
+                  <span className="shrink-0 w-6 h-6 rounded-lg neu-inset text-sky-900 text-xs font-bold flex items-center justify-center mt-0.5 tabular-nums">
                     {index + 1}
                   </span>
                   <span className="text-sm text-slate-700 leading-relaxed">
@@ -100,7 +100,7 @@ export default function HelpTriageSolver() {
             </ol>
           </div>
 
-          <div className="lg:col-span-4 flex flex-col justify-between bg-white border border-[#9DD2F2] rounded-xl p-5 shadow-2xs">
+          <div className="lg:col-span-4 flex flex-col justify-between neu-card rounded-xl p-5">
             <div>
               <p className="text-xs font-bold uppercase tracking-wide text-sky-900">
                 Langkah Lanjutan
@@ -115,7 +115,7 @@ export default function HelpTriageSolver() {
                 href={solution.actionHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-5 inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold shadow-[0_8px_18px_-4px_rgba(249,115,22,0.45),inset_0_1px_1px_rgba(255,255,255,0.35)] transition-all"
+                className="mt-5 inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold neu-btn-orange transition-colors"
               >
                 <span>{solution.actionLabel}</span>
                 <ExternalLink className="w-4 h-4" aria-hidden="true" />
@@ -123,7 +123,7 @@ export default function HelpTriageSolver() {
             ) : (
               <Link
                 href={solution.actionHref}
-                className="mt-5 inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold shadow-[0_8px_18px_-4px_rgba(249,115,22,0.45),inset_0_1px_1px_rgba(255,255,255,0.35)] transition-all"
+                className="mt-5 inline-flex items-center justify-center gap-2 min-h-[46px] px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-bold neu-btn-orange transition-colors"
               >
                 <span>{solution.actionLabel}</span>
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />

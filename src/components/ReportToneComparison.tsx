@@ -17,7 +17,7 @@ export default function ReportToneComparison() {
     <section
       id="contoh-penulisan"
       aria-labelledby="contoh-penulisan-heading"
-      className="bg-[#CCEAFC] border border-[#9DD2F2] rounded-2xl p-5 sm:p-7 shadow-sm scroll-mt-24"
+      className="bg-[#CCEAFC] border border-[#9DD2F2] rounded-2xl p-5 sm:p-7 shadow-[6px_6px_14px_rgba(145,192,224,0.3),-4px_-4px_12px_rgba(255,255,255,0.92)] scroll-mt-24"
     >
       <div>
         <h2
@@ -32,11 +32,11 @@ export default function ReportToneComparison() {
         </p>
       </div>
 
-      {/* Mode Switcher (Single-Row Mobile & Desktop, 3D Active Navy matching Navbar) */}
+      {/* Mode Switcher (Single-Row Mobile & Desktop, Neumorphic Inset + Navy 3D) */}
       <div
         role="tablist"
         aria-label="Pilih contoh penulisan laporan"
-        className="mt-5 grid grid-cols-2 gap-1.5 sm:gap-2 bg-white border border-[#9DD2F2] rounded-2xl p-1.5"
+        className="mt-5 grid grid-cols-2 gap-1.5 sm:gap-2 neu-inset rounded-2xl p-1.5"
       >
         {REPORT_TONE_EXAMPLES.map((example) => {
           const isSelected = example.id === activeTone;
@@ -51,8 +51,8 @@ export default function ReportToneComparison() {
               onClick={() => setActiveTone(example.id)}
               className={`min-w-0 min-h-[44px] px-2 sm:px-4 py-2 rounded-xl text-[11px] sm:text-sm font-bold whitespace-nowrap transition-colors cursor-pointer ${
                 isSelected
-                  ? 'bg-[#0B132B] text-white shadow-[0_8px_18px_-4px_rgba(11,19,43,0.48),inset_0_1px_1px_rgba(255,255,255,0.24)]'
-                  : 'text-slate-700 hover:bg-[#E5F4FC] hover:text-slate-950'
+                  ? 'bg-[#0B132B] text-white neu-btn-navy'
+                  : 'text-slate-700 hover:bg-white/80 hover:text-slate-950'
               }`}
             >
               <span className="sm:hidden">{example.mobileLabel}</span>
@@ -67,7 +67,7 @@ export default function ReportToneComparison() {
         role="tabpanel"
         id={`tone-panel-${currentExample.id}`}
         aria-labelledby={`tone-tab-${currentExample.id}`}
-        className="mt-4 bg-white border border-[#9DD2F2] rounded-xl p-5 shadow-2xs"
+        className="mt-4 neu-card rounded-xl p-5"
       >
         <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#E5F4FC]">
           <span
@@ -89,7 +89,7 @@ export default function ReportToneComparison() {
           </span>
         </div>
 
-        <div className="mt-4 rounded-xl bg-[#F0F8FD] border border-[#BFE3F7] p-4">
+        <div className="mt-4 rounded-xl neu-inset p-4">
           <p className="text-sm font-bold text-slate-900">
             {currentExample.sampleTitle}
           </p>

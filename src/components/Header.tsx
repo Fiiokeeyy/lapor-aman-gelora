@@ -195,8 +195,7 @@ const Header = () => {
             {navItems.map((item) => {
               const isActive =
                 activeNav === item.href ||
-                (item.href === '/' && (activeNav === '/' || activeNav === '')) ||
-                (item.href === '/#faq' && activeNav === '/faq');
+                (item.href === '/' && (activeNav === '/' || activeNav === ''));
               return (
                 <Link
                   key={item.label}
@@ -325,8 +324,7 @@ const Header = () => {
                 {navItems.map((item) => {
                   const isActive =
                     activeNav === item.href ||
-                    (item.href === '/' && (activeNav === '/' || activeNav === '')) ||
-                    (item.href === '/#faq' && activeNav === '/faq');
+                    (item.href === '/' && (activeNav === '/' || activeNav === ''));
                   return (
                     <Link
                       key={item.label}
